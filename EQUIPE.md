@@ -16,7 +16,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @OrganicPlanet444 | Worker | Eddy Fabre |
 
 ### Rôle 3 — Plateforme
 
