@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @Yliix | API | Thomas Nom |
+| @Yliix | API | Thomas Frouin |
 
 ### Rôle 2 — Worker
 
