@@ -22,13 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-
-### Rôle 4 — CI & Ops
-
-| Login GitHub | Rôle(s) | Prénom Nom |
-|---|---|---|
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @VIPVictorldr | Plateforme, CI & Ops | Victor Ledru |
 
 <!--
 Règles :
